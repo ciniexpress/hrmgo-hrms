@@ -1,0 +1,299 @@
+/* FullCalendar Custom Styling */
+
+.fc {
+  font-family: var(--heroui-font-sans);
+  color: var(--heroui-foreground);
+  background-color: var(--heroui-background);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: var(--heroui-shadow-sm);
+}
+
+/* Header */
+.fc-toolbar {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fc-toolbar-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--heroui-foreground);
+}
+
+.fc-button {
+  background-color: var(--heroui-default-100);
+  color: var(--heroui-default-700);
+  border: 1px solid var(--heroui-divider);
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.fc-button:hover {
+  background-color: var(--heroui-default-200);
+  color: var(--heroui-foreground);
+}
+
+.fc-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--heroui-primary-200);
+}
+
+.fc-button-active {
+  background-color: var(--heroui-primary) !important;
+  color: var(--heroui-primary-foreground) !important;
+  border-color: var(--heroui-primary) !important;
+  box-shadow: var(--heroui-shadow-sm);
+}
+
+/* Calendar Grid */
+.fc-daygrid-day {
+  background-color: var(--heroui-content1);
+  border: 1px solid var(--heroui-divider);
+}
+
+.fc-daygrid-day:hover {
+  background-color: var(--heroui-default-50);
+}
+
+.fc-day-today {
+  background-color: var(--heroui-primary-50) !important;
+}
+
+.fc-daygrid-day-number {
+  color: var(--heroui-default-600);
+  font-size: 13px;
+  padding: 8px;
+}
+
+.fc-day-today .fc-daygrid-day-number {
+  font-weight: 700;
+  color: var(--heroui-primary);
+}
+
+/* Events */
+.fc-event {
+  border-radius: 6px !important;
+  border: none !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  padding: 4px 6px !important;
+  margin: 1px 2px !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+  min-height: 20px !important;
+  display: flex !important;
+  align-items: center !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  z-index: 1 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+.fc-event:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15) !important;
+}
+
+.fc-event-title {
+  color: white !important;
+  font-weight: 600 !important;
+  font-size: 11px !important;
+  line-height: 1.2 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+/* Time Grid */
+.fc-timegrid-slot {
+  border-bottom: 1px solid var(--heroui-divider-100);
+}
+
+.fc-timegrid-axis {
+  background: var(--heroui-default-50);
+  border-right: 1px solid var(--heroui-divider);
+}
+
+.fc-timegrid-slot-label {
+  color: var(--heroui-default-600);
+  font-size: 12px;
+}
+
+/* Event Colors */
+.fc-event[style*="background-color: #0070F3"] {
+  background: linear-gradient(135deg, #0070F3, #0051CC) !important;
+}
+
+.fc-event[style*="background-color: #00C49F"] {
+  background: linear-gradient(135deg, #00C49F, #00A085) !important;
+}
+
+.fc-event[style*="background-color: #F5A524"] {
+  background: linear-gradient(135deg, #F5A524, #E8940F) !important;
+}
+
+.fc-event[style*="background-color: #F31260"] {
+  background: linear-gradient(135deg, #F31260, #D10A4F) !important;
+}
+
+.fc-event[style*="background-color: #8884D8"] {
+  background: linear-gradient(135deg, #8884D8, #6B68B8) !important;
+}
+
+.fc-event[style*="background-color: #FF6B6B"] {
+  background: linear-gradient(135deg, #FF6B6B, #FF5252) !important;
+}
+
+.fc-event[style*="background-color: #8B5CF6"] {
+  background: linear-gradient(135deg, #8B5CF6, #7C3AED) !important;
+}
+
+.fc-event[style*="background-color: #17C964"] {
+  background: linear-gradient(135deg, #17C964, #14B8A6) !important;
+}
+
+/* Dark mode support */
+[data-theme="dark"] .fc-toolbar-title {
+  color: var(--heroui-foreground);
+}
+
+[data-theme="dark"] .fc-daygrid-day-number {
+  color: var(--heroui-foreground);
+}
+
+[data-theme="dark"] .fc-daygrid-day {
+  background-color: var(--heroui-content1);
+}
+
+[data-theme="dark"] .fc-day-today {
+  background-color: var(--heroui-primary-100) !important;
+}
+
+[data-theme="dark"] .fc-button {
+  background: var(--heroui-default-200);
+  border-color: var(--heroui-divider);
+  color: var(--heroui-foreground);
+}
+
+[data-theme="dark"] .fc-button:hover {
+  background: var(--heroui-default-300);
+}
+
+[data-theme="dark"] .fc-timegrid-axis {
+  background: var(--heroui-default-100);
+}
+
+/* Popover */
+.fc-popover {
+  background-color: var(--heroui-content1);
+  border: 1px solid var(--heroui-divider);
+  border-radius: 8px;
+  box-shadow: var(--heroui-shadow-lg);
+}
+
+.fc-popover-header {
+  background-color: var(--heroui-default-50);
+  border-bottom: 1px solid var(--heroui-divider);
+  padding: 8px 12px;
+  font-weight: 600;
+  color: var(--heroui-foreground);
+}
+
+.fc-popover-body {
+  padding: 8px 12px;
+}
+
+.fc-popover-close {
+  color: var(--heroui-default-500);
+}
+
+.fc-popover-close:hover {
+  color: var(--heroui-foreground);
+}
+
+/* Overlapping events handling */
+.fc-daygrid-event {
+  margin: 1px 0 !important;
+  border-radius: 4px !important;
+  font-size: 10px !important;
+  padding: 2px 4px !important;
+  min-height: 18px !important;
+  line-height: 1.2 !important;
+}
+
+.fc-timegrid-event {
+  margin: 1px 0 !important;
+  border-radius: 4px !important;
+  font-size: 11px !important;
+  padding: 3px 6px !important;
+  min-height: 20px !important;
+  line-height: 1.3 !important;
+}
+
+/* Month view event stacking */
+.fc-daygrid-day-events {
+  margin: 0 !important;
+}
+
+.fc-daygrid-day-events .fc-event {
+  margin: 1px 0 !important;
+  width: calc(100% - 4px) !important;
+  border-radius: 3px !important;
+  font-size: 10px !important;
+  padding: 2px 4px !important;
+  min-height: 16px !important;
+}
+
+/* Week/Day view event positioning */
+.fc-timegrid-event-harness {
+  margin: 0 !important;
+}
+
+.fc-timegrid-event {
+  margin: 1px 0 !important;
+  border-radius: 4px !important;
+  font-size: 11px !important;
+  padding: 3px 6px !important;
+  min-height: 20px !important;
+  line-height: 1.3 !important;
+}
+
+/* Event text truncation */
+.fc-event-title {
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+  max-width: 100% !important;
+}
+
+/* Multiple events on same day */
+.fc-daygrid-day-frame {
+  min-height: 100px !important;
+}
+
+.fc-daygrid-day-events {
+  min-height: 80px !important;
+}
+
+/* Event overlap prevention */
+.fc-event-overlap {
+  z-index: 2 !important;
+}
+
+.fc-event-overlap.fc-event-start {
+  z-index: 3 !important;
+}
+
+.fc-event-overlap.fc-event-end {
+  z-index: 1 !important;
+}

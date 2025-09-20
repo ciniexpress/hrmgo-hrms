@@ -1,0 +1,372 @@
+/* Global spacing and alignment improvements */
+
+/* Ensure consistent spacing for all pages */
+.page-container {
+  padding: 1.5rem;
+  min-height: 100vh;
+}
+
+/* Better text contrast and readability */
+.text-readable {
+  color: var(--heroui-foreground);
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+/* Improved heading spacing */
+.heading-spacing {
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+/* Better paragraph spacing */
+.paragraph-spacing {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+/* Improved card spacing */
+.card-improved {
+  border-radius: 0.75rem;
+  box-shadow: var(--heroui-shadow-sm);
+  border: 1px solid var(--heroui-divider);
+}
+
+/* Better button spacing */
+.button-improved {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* Improved input spacing */
+.input-improved {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--heroui-divider);
+  transition: all 0.2s ease;
+}
+
+/* Better table spacing */
+.table-improved {
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid var(--heroui-divider);
+}
+
+.table-improved th,
+.table-improved td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--heroui-divider);
+}
+
+/* Improved modal spacing */
+.modal-improved {
+  border-radius: 1rem;
+  box-shadow: var(--heroui-shadow-lg);
+}
+
+/* Better icon spacing */
+.icon-improved {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+}
+
+/* Improved badge spacing */
+.badge-improved {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Better chip spacing */
+.chip-improved {
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Improved divider spacing */
+.divider-improved {
+  margin: 1.5rem 0;
+  border-color: var(--heroui-divider);
+}
+
+/* Better progress spacing */
+.progress-improved {
+  height: 0.5rem;
+  border-radius: 9999px;
+  background-color: var(--heroui-default-200);
+}
+
+/* Improved avatar spacing */
+.avatar-improved {
+  border: 2px solid var(--heroui-divider);
+  box-shadow: var(--heroui-shadow-sm);
+}
+
+/* Better dropdown spacing */
+.dropdown-improved {
+  border-radius: 0.5rem;
+  box-shadow: var(--heroui-shadow-lg);
+  border: 1px solid var(--heroui-divider);
+}
+
+/* Improved tooltip spacing */
+.tooltip-improved {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  background-color: var(--heroui-default-900);
+  color: var(--heroui-default-50);
+}
+
+/* Better loading spacing */
+.loading-improved {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* Improved error spacing */
+.error-improved {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: var(--heroui-danger-50);
+  border: 1px solid var(--heroui-danger-200);
+  color: var(--heroui-danger-700);
+}
+
+/* Better success spacing */
+.success-improved {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: var(--heroui-success-50);
+  border: 1px solid var(--heroui-success-200);
+  color: var(--heroui-success-700);
+}
+
+/* Improved warning spacing */
+.warning-improved {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: var(--heroui-warning-50);
+  border: 1px solid var(--heroui-warning-200);
+  color: var(--heroui-warning-700);
+}
+
+/* Better info spacing */
+.info-improved {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: var(--heroui-primary-50);
+  border: 1px solid var(--heroui-primary-200);
+  color: var(--heroui-primary-700);
+}
+
+/* Improve text readability and spacing */
+.text-content {
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+/* Better card spacing */
+.card-spacing {
+  margin-bottom: 1.5rem;
+}
+
+/* Improved button spacing */
+.button-group {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Better form spacing */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+/* Improved table spacing */
+.table-container {
+  overflow-x: auto;
+  border-radius: 0.5rem;
+}
+
+/* Better modal spacing */
+.modal-content {
+  padding: 1.5rem;
+}
+
+/* Improved grid spacing */
+.grid-spacing {
+  gap: 1.5rem;
+}
+
+/* Better icon alignment */
+.icon-align {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Improved text hierarchy */
+.text-hierarchy h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.text-hierarchy h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+}
+
+.text-hierarchy h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.text-hierarchy p {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+/* Better spacing for lists */
+.list-spacing {
+  padding-left: 1.5rem;
+}
+
+.list-spacing li {
+  margin-bottom: 0.5rem;
+}
+
+/* Improved badge and chip spacing */
+.badge-spacing {
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+/* Better divider spacing */
+.divider-spacing {
+  margin: 1.5rem 0;
+}
+
+/* Improved input spacing */
+.input-spacing {
+  margin-bottom: 1rem;
+}
+
+/* Better card header spacing */
+.card-header-spacing {
+  padding: 1.5rem 1.5rem 0 1.5rem;
+}
+
+.card-body-spacing {
+  padding: 1.5rem;
+}
+
+.card-footer-spacing {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+/* Improved navigation spacing */
+.nav-spacing {
+  padding: 0.75rem 1rem;
+}
+
+/* Better sidebar spacing */
+.sidebar-spacing {
+  padding: 1rem;
+}
+
+/* Improved responsive spacing */
+@media (max-width: 768px) {
+  .page-container {
+    padding: 1rem;
+  }
+  
+  .card-body-spacing {
+    padding: 1rem;
+  }
+  
+  .card-header-spacing {
+    padding: 1rem 1rem 0 1rem;
+  }
+  
+  .card-footer-spacing {
+    padding: 0 1rem 1rem 1rem;
+  }
+}
+
+/* Better focus states */
+.focus-improved:focus {
+  outline: 2px solid var(--heroui-primary);
+  outline-offset: 2px;
+}
+
+/* Improved hover states */
+.hover-improved:hover {
+  transform: translateY(-1px);
+  transition: transform 0.2s ease;
+}
+
+/* Better loading states */
+.loading-improved {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Improved error states */
+.error-improved {
+  border-color: var(--heroui-danger);
+  background-color: var(--heroui-danger-50);
+}
+
+/* Better success states */
+.success-improved {
+  border-color: var(--heroui-success);
+  background-color: var(--heroui-success-50);
+}
+
+/* Improved disabled states */
+.disabled-improved {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Better scrollbar styling */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--heroui-default-300) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--heroui-default-300);
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--heroui-default-400);
+}

@@ -1,0 +1,270 @@
+/* src/styles/calendar.css */
+
+.rbc-calendar {
+  font-family: var(--heroui-font-sans);
+  color: var(--heroui-foreground);
+  background-color: var(--heroui-background);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: var(--heroui-shadow-sm);
+}
+
+.rbc-header {
+  color: var(--heroui-default-700);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--heroui-divider);
+}
+
+.rbc-month-view,
+.rbc-time-view {
+  border: none;
+}
+
+.rbc-day-bg {
+  background-color: var(--heroui-content1);
+}
+
+.rbc-off-range-bg {
+  background-color: var(--heroui-default-50);
+}
+
+.rbc-today {
+  background-color: var(--heroui-primary-50);
+}
+
+.rbc-date-cell {
+  padding: 8px;
+  font-size: 13px;
+  color: var(--heroui-default-600);
+}
+
+.rbc-date-cell.rbc-now {
+  font-weight: 700;
+  color: var(--heroui-primary);
+}
+
+.rbc-current-time-indicator {
+  background: var(--heroui-primary);
+}
+
+.rbc-event {
+  border-radius: 6px !important;
+  border: none !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  padding: 4px 6px !important;
+  margin: 2px 4px !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+  min-height: 22px !important;
+  display: flex !important;
+  align-items: center !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  z-index: 1 !important;
+}
+
+.rbc-event:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15) !important;
+}
+
+.rbc-event-content {
+  color: white !important;
+  font-weight: 600 !important;
+  font-size: 11px !important;
+  line-height: 1.2 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+.rbc-event-label {
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+/* Specific event type colors - using hex colors */
+.rbc-event[style*="background-color: #0070F3"] { /* Primary - Meeting */
+  background: linear-gradient(135deg, #0070F3, #0051CC) !important;
+}
+
+.rbc-event[style*="background-color: #00C49F"] { /* Success - Planning */
+  background: linear-gradient(135deg, #00C49F, #00A085) !important;
+}
+
+.rbc-event[style*="background-color: #F5A524"] { /* Warning - Client */
+  background: linear-gradient(135deg, #F5A524, #E8940F) !important;
+}
+
+.rbc-event[style*="background-color: #F31260"] { /* Danger - Event */
+  background: linear-gradient(135deg, #F31260, #D10A4F) !important;
+}
+
+.rbc-event[style*="background-color: #8884D8"] { /* Secondary - Review */
+  background: linear-gradient(135deg, #8884D8, #6B68B8) !important;
+}
+
+.rbc-event[style*="background-color: #FF6B6B"] { /* Custom Red - Deadline */
+  background: linear-gradient(135deg, #FF6B6B, #FF5252) !important;
+}
+
+.rbc-event[style*="background-color: #8B5CF6"] { /* Purple - Training */
+  background: linear-gradient(135deg, #8B5CF6, #7C3AED) !important;
+}
+
+.rbc-event[style*="background-color: #17C964"] { /* Green - Holiday */
+  background: linear-gradient(135deg, #17C964, #14B8A6) !important;
+}
+
+.rbc-toolbar {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Hide the default view buttons since we have custom ones */
+.rbc-toolbar .rbc-btn-group {
+  display: none !important;
+}
+
+.rbc-toolbar button {
+  background-color: var(--heroui-default-100);
+  color: var(--heroui-default-700);
+  border: 1px solid var(--heroui-divider);
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.rbc-toolbar button:hover {
+  background-color: var(--heroui-default-200);
+  color: var(--heroui-foreground);
+}
+
+.rbc-toolbar button.rbc-active {
+  background-color: var(--heroui-primary) !important;
+  color: var(--heroui-primary-foreground) !important;
+  border-color: var(--heroui-primary) !important;
+  box-shadow: var(--heroui-shadow-sm);
+}
+
+.rbc-toolbar-label {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--heroui-foreground);
+}
+
+.rbc-btn-group {
+  display: flex;
+  gap: 4px;
+}
+
+.rbc-btn-group button {
+  margin: 0;
+}
+
+.rbc-month-row {
+  border-bottom: 1px solid var(--heroui-divider);
+}
+
+.rbc-day-bg {
+  border-right: 1px solid var(--heroui-divider);
+}
+
+.rbc-day-bg:last-child {
+  border-right: none;
+}
+
+.rbc-time-view {
+  border: 1px solid var(--heroui-divider);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.rbc-time-header {
+  border-bottom: 1px solid var(--heroui-divider);
+}
+
+.rbc-time-content {
+  border-top: 1px solid var(--heroui-divider);
+}
+
+.rbc-time-slot {
+  border-bottom: 1px solid var(--heroui-divider-100);
+}
+
+.rbc-timeslot-group {
+  border-bottom: 1px solid var(--heroui-divider);
+}
+
+.rbc-time-gutter {
+  background: var(--heroui-default-50);
+  border-right: 1px solid var(--heroui-divider);
+}
+
+.rbc-time-gutter .rbc-timeslot-group {
+  border-bottom: 1px solid var(--heroui-divider-100);
+}
+
+.rbc-day-slot .rbc-events-container {
+  margin-right: 0;
+}
+
+.rbc-day-slot .rbc-event {
+  margin: 2px 4px;
+}
+
+.rbc-month-view .rbc-event {
+  margin: 1px 2px;
+  min-height: 18px;
+}
+
+.rbc-month-view .rbc-date-cell {
+  padding: 12px 8px;
+  min-height: 100px;
+}
+
+.rbc-month-view .rbc-row {
+  min-height: 100px;
+}
+
+/* Dark mode support */
+[data-theme="dark"] .rbc-header {
+  color: var(--heroui-foreground);
+}
+
+[data-theme="dark"] .rbc-date-cell {
+  color: var(--heroui-foreground);
+}
+
+[data-theme="dark"] .rbc-off-range-bg {
+  background: var(--heroui-default-100);
+}
+
+[data-theme="dark"] .rbc-today {
+  background: var(--heroui-primary-100);
+}
+
+[data-theme="dark"] .rbc-toolbar button {
+  background: var(--heroui-default-200);
+  border-color: var(--heroui-divider);
+  color: var(--heroui-foreground);
+}
+
+[data-theme="dark"] .rbc-toolbar button:hover {
+  background: var(--heroui-default-300);
+}
+
+[data-theme="dark"] .rbc-toolbar-label {
+  color: var(--heroui-foreground);
+}
+
+[data-theme="dark"] .rbc-time-gutter {
+  background: var(--heroui-default-100);
+}
